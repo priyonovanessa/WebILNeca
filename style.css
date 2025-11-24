@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f6f9ff;
+    padding-top: 90px;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    width: 100%;
+    padding: 18px 0;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+    transition: .3s;
+}
+
+.navbar a:hover {
+    color: #4A72D4;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    border-radius: 10px;
+    padding: 10px 0;
+    min-width: 160px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+}
+
+.dropdown-content a:hover {
+    background: #e9efff;
+    color: #4A72D4;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+/* CONTENT BOX */
+.container {
+    width: 85%;
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 18px rgba(0,0,0,0.07);
+}
+
+h1 {
+    color: #4A72D4;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin: 18px 0 10px;
+    color: #333;
+}
+
+p, li {
+    line-height: 1.7;
+    font-size: 16px;
+    color: #444;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
